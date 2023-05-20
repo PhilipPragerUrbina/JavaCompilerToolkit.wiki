@@ -23,6 +23,6 @@ Types can be of any size, and the size support depends on the compile target.
 //todo more here
 ## LOGIC
 * OR boolean boolean boolean = Perform a logical or between two booleans to a target boolean(third)
-* ANDboolean boolean boolean = Perform a logical AND between two booleans to a target boolean(third)
+* AND boolean boolean boolean = Perform a logical AND between two booleans to a target boolean(third)
 
 # This page is under construction!
