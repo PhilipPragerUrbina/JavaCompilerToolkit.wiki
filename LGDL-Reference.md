@@ -56,6 +56,10 @@ You can do this by attaching a save name to a group: `[save_name](stuff_to_save)
 
 Everything directly in that group will be saved as part of that node, any saved nodes within will be children.
 
+Add a <- to the front of the save block, to tell it to also save the previous expression as well, when saving repeating values.
+Very useful for binary expressions!
+Example: `binary-> number , <-[binary](operator, number)*;`
+
 ### Combining rules together
 Put your rules together to make a full grammar!
 
